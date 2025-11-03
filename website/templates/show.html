@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>煙塵辨識網站</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>煙塵辨識網站</h1>
+
+    <h3>原始圖片</h3>
+    <img src="{{ original_image }}" width="400">
+
+     <h3>辨識後圖片</h3>
+    <img src="{{ result_image }}" width="400">
+
+    <p><a href="/">返回首頁</a></p>
+    <!-- <script src="main.js"></script> -->
+</body>
+</html>

@@ -1,0 +1,6 @@
+train: data/train/images
+val: data/val/images
+test: data/test/images  # 選填
+
+nc: 1  # 類別數
+names: ['dust']

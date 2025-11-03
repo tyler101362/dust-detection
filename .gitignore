@@ -1,0 +1,8 @@
+.gradio/
+.vscode/
+data/
+runs/
+yolov12/
+prac.py
+restapi.py
+yolo12n.pt
